@@ -1,8 +1,7 @@
 import java.util.Scanner;
 
 public class Cinstud {
-
-    public static void main(String[] args) {
+    public void formatStudentDetails() {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter student name: ");
@@ -10,7 +9,7 @@ public class Cinstud {
 
         System.out.print("Enter student ID: ");
         int studentId = scanner.nextInt();
-        scanner.nextLine(); // clear leftover newline
+        scanner.nextLine();
 
         System.out.print("Enter student email: ");
         String email = scanner.nextLine();
@@ -18,9 +17,10 @@ public class Cinstud {
         System.out.print("Enter student course: ");
         String course = scanner.nextLine();
 
-        Student student = new Student(name, studentId, email, course);
-        student.displayDetails();
-
-        scanner.close();
+        System.out.println("\nStudent Details:");
+        System.out.println("Name: " + name);
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Email: " + email);
+        System.out.println("Course: " + course);
     }
 }
