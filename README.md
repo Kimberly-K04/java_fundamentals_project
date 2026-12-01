@@ -11,5 +11,5 @@ This repository contains basic java code based on what we have covered so far
 git clone  git@github.com:Kimberly-K04/java_fundamentals_project.git
 cd java_fundamentals_project
 cd src
-java *.java
+javac *.java
 java Main
